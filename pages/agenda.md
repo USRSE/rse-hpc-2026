@@ -28,7 +28,7 @@ SIG](https://tkoskela.github.io/talks/2026-sc-hpc-rse-workshop/) -- Tuomas Koske
     - 55 minutes: Lightning talks 2
         - [Learning by Building: An RSE Journey Across Emerging Technologies](https://docs.google.com/presentation/d/1AI9VWDWoLeOs7xSE8OQ6UvAf5BWn6pLPErOCbBVmNp0/edit?usp=drive_link) -- Kazutomo Yoshii, Argonne National Laboratory
         - [Research Software Threat Modeling: Findings from a Community
-        Workshop](https://drive.google.com/file/d/1g8zaX7RnTcwhqLH72D5EhRurg65z6Dpl/view?usp=drive_link) -- George K. Thiruvathukal, Loyola University Chicago
+        Workshop](https://doi.org/10.6084/m9.figshare.35018893) -- George K. Thiruvathukal, Loyola University Chicago
         - ~~Research Software Engineering for Accountable Health AI -- Samson
         Cournane, Johns Hopkins University~~
         - [Checkpoint-Restart Workflows with Large-Scale Community Compute
